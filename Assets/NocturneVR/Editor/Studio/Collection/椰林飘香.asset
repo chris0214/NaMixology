@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c59592f86bef20c479e18bc77c1aa775, type: 3}
+  m_Name: "椰林飘香"
+  m_EditorClassIdentifier:
+  formula:
+    title: "椰林飘香"
+    ice: 1
+    vessel: 1
+    iceForm: 2
+    garnish: 27
+    rows:
+    - liquid:
+        title: "白朗姆"
+        tint: {r: 0.96471, g: 0.96863, b: 0.92549, a: 1}
+        alcohol: 40
+        strength: 0.79
+        density: 0.95
+        viscosity: 0.1
+        spread: 0.77
+        haze: 0
+        gas: 0
+        settling: 0
+        ior: 1.342
+        glow: 0
+        temperature: 20
+        cling: 0.23
+        filament: 0.21
+      ml: 45
+    - liquid:
+        title: "菠萝汁"
+        tint: {r: 0.97647, g: 0.79608, b: 0.32549, a: 1}
+        alcohol: 0
+        strength: 0.79
+        density: 1.04
+        viscosity: 0.26
+        spread: 0.58
+        haze: 0.38
+        gas: 0
+        settling: 0.08
+        ior: 1.3386
+        glow: 0
+        temperature: 8
+        cling: 0.36
+        filament: 0.37
+      ml: 90
+    - liquid:
+        title: "椰乳"
+        tint: {r: 0.97647, g: 0.96863, b: 0.94118, a: 1}
+        alcohol: 0
+        strength: 0.79
+        density: 1.025
+        viscosity: 0.53
+        spread: 0.27
+        haze: 0.94
+        gas: 0
+        settling: 0
+        ior: 1.3365
+        glow: 0
+        temperature: 5
+        cling: 0.6
+        filament: 0.62
+      ml: 35

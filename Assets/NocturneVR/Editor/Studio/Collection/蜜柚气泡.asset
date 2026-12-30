@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c59592f86bef20c479e18bc77c1aa775, type: 3}
+  m_Name: "蜜柚气泡"
+  m_EditorClassIdentifier:
+  formula:
+    title: "蜜柚气泡"
+    ice: 1
+    vessel: 3
+    iceForm: 2
+    garnish: 11
+    rows:
+    - liquid:
+        title: "西柚汁"
+        tint: {r: 1.0, g: 0.59608, b: 0.49412, a: 1}
+        alcohol: 0
+        strength: 0.79
+        density: 1.04
+        viscosity: 0.26
+        spread: 0.58
+        haze: 0.38
+        gas: 0
+        settling: 0.08
+        ior: 1.3386
+        glow: 0
+        temperature: 8
+        cling: 0.36
+        filament: 0.37
+      ml: 80
+    - liquid:
+        title: "\u82CF\u6253\u6C34"
+        tint: {r: 0.92941177, g: 0.9764706, b: 0.9607843, a: 1}
+        alcohol: 0
+        strength: 0.82
+        density: 1.008
+        viscosity: 0.035
+        spread: 0.69
+        haze: 0
+        gas: 0.9
+        settling: 0
+        ior: 1.333
+        glow: 0
+        temperature: 20
+        cling: 0.76
+        filament: 1
+      ml: 65
+    - liquid:
+        title: "蜂蜜糖浆"
+        tint: {r: 0.9098, g: 0.57647, b: 0.13333, a: 1}
+        alcohol: 0
+        strength: 1.12
+        density: 1.31
+        viscosity: 0.84
+        spread: 0.11
+        haze: 0.01
+        gas: 0
+        settling: 0.93
+        ior: 1.3764
+        glow: 0
+        temperature: 20
+        cling: 0.86
+        filament: 0.92
+      ml: 15

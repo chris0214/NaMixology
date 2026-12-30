@@ -1,0 +1,47 @@
+# Unity caches and local test output
+/Library/
+/Logs/
+/Temp/
+/Obj/
+/obj/
+/UserSettings/
+/Builds/
+/Build/
+/ClientSimStorage/
+/MemoryCaptures/
+/Recordings/
+/.vs/
+/.idea/
+*.csproj
+*.sln
+*.user
+*.log
+*.vrcw
+*.unitypackage
+*.keystore
+*.pfx
+*.pem
+.env
+.env.*
+.DS_Store
+Thumbs.db
+
+# Installed and generated SDK files
+/Packages/*
+!/Packages/manifest.json
+!/Packages/packages-lock.json
+!/Packages/vpm-manifest.json
+/Assets/UdonSharp/
+/Assets/UdonSharp.meta
+/Assets/Editor/NocturnePrivate*
+/Assets/Editor/NocturneOnce.*
+/Assets/Editor/NocturneWorldCheck.*
+
+# Keep the generated Unity input under GarnishStudio/Build
+__pycache__/
+*.pyc
+/GarnishStudio/CC0/*
+!/GarnishStudio/CC0/manifest.json
+/GarnishStudio/*.blend*
+/GarnishStudio/*.hip*
+/GarnishStudio/backup/

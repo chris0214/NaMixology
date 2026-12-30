@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c59592f86bef20c479e18bc77c1aa775, type: 3}
+  m_Name: "曼哈顿"
+  m_EditorClassIdentifier:
+  formula:
+    title: "曼哈顿"
+    ice: 0
+    vessel: 3
+    iceForm: 0
+    garnish: 24
+    rows:
+    - liquid:
+        title: "黑麦威士忌"
+        tint: {r: 0.70196, g: 0.38824, b: 0.07843, a: 1}
+        alcohol: 45
+        strength: 0.79
+        density: 0.95
+        viscosity: 0.1
+        spread: 0.77
+        haze: 0
+        gas: 0
+        settling: 0
+        ior: 1.344
+        glow: 0
+        temperature: 20
+        cling: 0.23
+        filament: 0.21
+      ml: 60
+    - liquid:
+        title: "甜味美思"
+        tint: {r: 0.58039, g: 0.22353, b: 0.11765, a: 1}
+        alcohol: 16
+        strength: 0.79
+        density: 0.99
+        viscosity: 0.14
+        spread: 0.76
+        haze: 0.01
+        gas: 0
+        settling: 0
+        ior: 1.338
+        glow: 0
+        temperature: 10
+        cling: 0.26
+        filament: 0.25
+      ml: 30

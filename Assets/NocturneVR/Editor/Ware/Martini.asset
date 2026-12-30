@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1f513cbbba262574f930e340485b6a8e, type: 3}
+  m_Name: Martini
+  m_EditorClassIdentifier: 
+  bottle: 0
+  title: "\u9A6C\u5929\u5C3C\u676F"
+  inside:
+  - {x: 88, y: 5}
+  - {x: 90, y: 8}
+  - {x: 155, y: 55}
+  wallMM: 1.6
+  footMM: 34
+  gripMM: 54
+  flow: 1
+  stockMl: 510
+  glass: {r: 0.97, g: 0.988, b: 1, a: 1}

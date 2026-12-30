@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d5609754801f35a4a82501ae54d33efe, type: 3}
+  m_Name: "牛奶"
+  m_EditorClassIdentifier:
+  category: 乳饮
+  liquid:
+    title: "牛奶"
+    tint: {r: 1.0, g: 0.97647, b: 0.92549, a: 1}
+    alcohol: 0
+    strength: 0.79
+    density: 1.025
+    viscosity: 0.34
+    spread: 0.27
+    haze: 0.94
+    gas: 0
+    settling: 0
+    ior: 1.3365
+    glow: 0
+    temperature: 5
+    cling: 0.43
+    filament: 0.44
+  suggestedMl: 45

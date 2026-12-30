@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c59592f86bef20c479e18bc77c1aa775, type: 3}
+  m_Name: "\u7425\u73C0\u51B0\u917F"
+  m_EditorClassIdentifier: 
+  formula:
+    title: "\u5A01\u58EB\u5FCC\u52A0\u51B0\u82CF\u6253"
+    ice: 1
+    rows:
+    - liquid:
+        title: "\u5A01\u58EB\u5FCC"
+        tint: {r: 0.96862745, g: 0.6117647, b: 0.21568628, a: 1}
+        alcohol: 40
+        strength: 0.87
+        density: 0.94
+        viscosity: 0.09
+        spread: 0.59
+        haze: 0
+        gas: 0
+        settling: 0
+        ior: 1.358
+        glow: 0
+        temperature: 22
+        cling: 0.82
+        filament: 1
+      ml: 125
+    - liquid:
+        title: "\u82CF\u6253\u6C34"
+        tint: {r: 0.92941177, g: 0.9764706, b: 0.9607843, a: 1}
+        alcohol: 0
+        strength: 0.82
+        density: 1.008
+        viscosity: 0.035
+        spread: 0.69
+        haze: 0
+        gas: 0.9
+        settling: 0
+        ior: 1.333
+        glow: 0
+        temperature: 18
+        cling: 0.76
+        filament: 1
+      ml: 30

@@ -1,0 +1,90 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c59592f86bef20c479e18bc77c1aa775, type: 3}
+  m_Name: "浓缩咖啡马天尼"
+  m_EditorClassIdentifier:
+  formula:
+    title: "浓缩咖啡马天尼"
+    ice: 0
+    vessel: 2
+    iceForm: 0
+    garnish: 48
+    notes: "咖啡放凉后与其他材料加冰摇匀，滤入马天尼杯。"
+    rows:
+    - liquid:
+        title: "伏特加"
+        tint: {r: 0.97647, g: 0.98824, b: 1.0, a: 1}
+        alcohol: 40
+        strength: 0.79
+        density: 0.95
+        viscosity: 0.1
+        spread: 0.77
+        haze: 0
+        gas: 0
+        settling: 0
+        ior: 1.342
+        glow: 0
+        temperature: 20
+        cling: 0.23
+        filament: 0.21
+      ml: 40
+    - liquid:
+        title: "\u5496\u5561\u9152"
+        tint: {r: 0.5372549, g: 0.25490198, b: 0.1254902, a: 1}
+        alcohol: 20
+        strength: 1.04
+        density: 1.062
+        viscosity: 0.14
+        spread: 0.34
+        haze: 0
+        gas: 0
+        settling: 0
+        ior: 1.358
+        glow: 0
+        temperature: 20
+        cling: 0.76
+        filament: 1
+      ml: 20
+    - liquid:
+        title: "浓缩咖啡"
+        tint: {r: 0.25098, g: 0.08235, b: 0.01961, a: 1}
+        alcohol: 0
+        strength: 0.79
+        density: 1.005
+        viscosity: 0.13
+        spread: 0.78
+        haze: 0.34
+        gas: 0
+        settling: 0
+        ior: 1.3337
+        glow: 0
+        temperature: 42
+        cling: 0.25
+        filament: 0.24
+      ml: 30
+    - liquid:
+        title: "原味糖浆"
+        tint: {r: 1.0, g: 0.95686, b: 0.87451, a: 1}
+        alcohol: 0
+        strength: 1.12
+        density: 1.31
+        viscosity: 0.84
+        spread: 0.11
+        haze: 0.01
+        gas: 0
+        settling: 0.93
+        ior: 1.3764
+        glow: 0
+        temperature: 20
+        cling: 0.86
+        filament: 0.92
+      ml: 5

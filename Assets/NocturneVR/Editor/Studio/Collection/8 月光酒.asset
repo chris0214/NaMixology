@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d5609754801f35a4a82501ae54d33efe, type: 3}
+  m_Name: "8 \u6708\u5149\u9152"
+  m_EditorClassIdentifier: 
+  category: 利口酒
+  liquid:
+    title: "\u6708\u5149\u9152"
+    tint: {r: 0.5176471, g: 0.3764706, b: 0.88235295, a: 1}
+    alcohol: 18
+    strength: 0.96
+    density: 1.142
+    viscosity: 0.54
+    spread: 0.17
+    haze: 0.19
+    gas: 0
+    settling: 0.6
+    ior: 1.39
+    glow: 0.18
+    temperature: 20
+    cling: 0.76
+    filament: 1
+  suggestedMl: 35

@@ -1,0 +1,86 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c59592f86bef20c479e18bc77c1aa775, type: 3}
+  m_Name: "\u6708\u4E0B\u5FAE\u91BA"
+  m_EditorClassIdentifier: 
+  formula:
+    title: "\u6708\u5149\u9152\u5976\u6CB9\u82CF\u6253"
+    ice: 0
+    rows:
+    - liquid:
+        title: "\u91D1\u9152"
+        tint: {r: 0.9490196, g: 0.98039216, b: 0.99607843, a: 1}
+        alcohol: 40
+        strength: 0.6
+        density: 0.95
+        viscosity: 0.07
+        spread: 0.76
+        haze: 0
+        gas: 0
+        settling: 0
+        ior: 1.358
+        glow: 0
+        temperature: 20
+        cling: 0.76
+        filament: 1
+      ml: 42
+    - liquid:
+        title: "\u82CF\u6253\u6C34"
+        tint: {r: 0.92941177, g: 0.9764706, b: 0.9607843, a: 1}
+        alcohol: 0
+        strength: 0.82
+        density: 1.008
+        viscosity: 0.035
+        spread: 0.69
+        haze: 0
+        gas: 0.9
+        settling: 0
+        ior: 1.333
+        glow: 0
+        temperature: 20
+        cling: 0.76
+        filament: 1
+      ml: 95
+    - liquid:
+        title: "\u6708\u5149\u9152"
+        tint: {r: 0.5176471, g: 0.3764706, b: 0.88235295, a: 1}
+        alcohol: 18
+        strength: 0.96
+        density: 1.142
+        viscosity: 0.54
+        spread: 0.17
+        haze: 0.19
+        gas: 0
+        settling: 0.6
+        ior: 1.39
+        glow: 0.18
+        temperature: 20
+        cling: 0.76
+        filament: 1
+      ml: 38
+    - liquid:
+        title: "\u5976\u6CB9"
+        tint: {r: 0.9647059, g: 0.91764706, b: 0.81960785, a: 1}
+        alcohol: 0
+        strength: 0.96
+        density: 0.996
+        viscosity: 0.44
+        spread: 0.21
+        haze: 1
+        gas: 0
+        settling: 0
+        ior: 1.348
+        glow: 0
+        temperature: 20
+        cling: 0.76
+        filament: 1
+      ml: 30
